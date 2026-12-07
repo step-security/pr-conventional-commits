@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "ytanikin/pr-conventional-commits",
+    "synced_tag": "1.5.2",
+    "synced_commit": "639145d78959c53c43112365837e3abd21ed67c1",
+    "archived": false
+  }
+}
